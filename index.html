@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Copy Ninja Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Bootstrap CSS (utilities only) -->
+<link
+  href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+  rel="stylesheet"
+/>
+
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <!-- <nav id="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <div class="logo-circle">
+          <div class="logo-dot"></div>
+        </div>
+        <div>
+          <strong>HATAKE</strong><br>
+          <small style="color:var(--orange); letter-spacing:0.4em;">COPY NINJA</small>
+        </div>
+      </div>
+
+      <div class="nav-links">
+        <a href="#about">Tactics</a>
+        <a href="#projects">Missions</a>
+        <a href="#experience">Log</a>
+        <a href="#contact">Summon</a>
+      </div>
+    </div>
+  </nav> -->
+  <nav id="navbar" class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+
+    <!-- LOGO -->
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <div class="logo-circle">
+        <div class="logo-dot"></div>
+      </div>
+      <div>
+        <strong>HATAKE</strong><br>
+        <small style="color:var(--orange); letter-spacing:0.4em;">
+          COPY NINJA
+        </small>
+      </div>
+    </a>
+
+    <!-- TOGGLER -->
+    <button
+      class="navbar-toggler border-0"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#mainNav"
+    >
+      <span style="color:var(--orange); font-size:28px;">☰</span>
+    </button>
+
+    <!-- LINKS -->
+    <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+      <div class="nav-links">
+        <a href="#about">Tactics</a>
+        <a href="#projects">Missions</a>
+        <a href="#experience">Log</a>
+        <a href="#contact">Summon</a>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <div class="hero-bg">
+      <img src="https://wallpapers-clan.com/wp-content/uploads/2024/06/naruto-kakashi-hatake-lightning-chidori-desktop-wallpaper-preview.jpg">
+    </div>
+
+    <div class="hero-content">
+      <div class="badge">SMRITI SINGH | FRONTEND NINJA</div>
+
+      <h1>
+        THE COPY NINJA<br>
+        <span class="gradient">OF REACT.</span>
+      </h1>
+
+      <p>
+        Frontend Architect crafting <b style="color:var(--orange)">React, Next.js & TypeScript</b> experiences —
+        turning Figma into fast, pixel-perfect products, with a passion for Blockchain and Web3.
+      </p>
+
+
+      <div class="buttons">
+        <a class="btn-primary" href="#projects">Mission Archive</a>
+        <a class="btn-outline" href="#contact">Initiate Summon</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="about" class="skills">
+    <div class="skills-container">
+      <h2 class="skills-title">Shinobi <span style="color:var(--red)">Arsenal</span></h2>
+      <div class="underline"></div>
+
+      <div class="skills-grid">
+        <div class="category">
+          <h3>Nature Transformation</h3>
+
+          <div class="skill">
+            <div class="skill-header"><span>React</span><span>90%</span></div>
+            <div class="bar">
+              <div class="bar-fill" data-level="90"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-header"><span>Next.js</span><span>85%</span></div>
+            <div class="bar">
+              <div class="bar-fill" data-level="85"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-header"><span>Tailwind / Bootstrap</span><span>95%</span></div>
+            <div class="bar">
+              <div class="bar-fill" data-level="95"></div>
+            </div>
+          </div>
+        </div>
+        <div class="category">
+          <h3>Hidden Jutsu</h3>
+
+          <div class="skill">
+            <div class="skill-header"><span>Redux Toolkit</span><span>88%</span></div>
+            <div class="bar">
+              <div class="bar-fill" data-level="88"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-header"><span>SEO / Accessibility</span><span>85%</span></div>
+            <div class="bar">
+              <div class="bar-fill" data-level="85"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-header"><span>Performance Opt.</span><span>82%</span></div>
+            <div class="bar">
+              <div class="bar-fill" data-level="82"></div>
+            </div>
+          </div>
+        </div>
+        <div class="category">
+          <h3>Tactical</h3>
+
+          <div class="skill">
+            <div class="skill-header"><span>Git / ClickUp / Jira</span><span>90%</span></div>
+            <div class="bar">
+              <div class="bar-fill" data-level="90"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-header"><span>Xcode / Android Studio</span><span>75%</span></div>
+            <div class="bar">
+              <div class="bar-fill" data-level="75"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-header"><span>Postman / Ngrok</span><span>85%</span></div>
+            <div class="bar">
+              <div class="bar-fill" data-level="85"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div style="text-align:right;margin-bottom:80px">
+        <h2>Mission <span style="color:var(--red)">Archive</span></h2>
+        <div class="divider" style="margin-left:auto"></div>
+      </div>
+      <div class="grid" id="projectsGrid">
+        <div class="card">
+          <div style="position: relative;">
+            <img src="./assets/images/ed.png" class="project-img">
+            <div style="position:absolute;top:16px;right:16px;
+        border:2px solid var(--orange);width:40px;height:40px;
+        display:grid;place-items:center;transform:rotate(45deg)">
+              <span style="transform:rotate(-45deg);font-weight:900">S</span>
+            </div>
+          </div>
+          <div style="padding:32px">
+            <h3>Endless Domains</h3>
+            <p style="color:#aaa">Built and enhanced core platform functionalities with performance optimizations,
+              integrated identity tools, affiliate program support, and marketplace utilities to improve user engagement
+              and scalability.</p>
+            <div style="display:flex;gap:8px;margin:16px 0">
+              <span class="mono"
+                style="border:1px solid var(--border);padding:4px 8px;color:var(--orange)">Nextjs</span>
+              <span class="mono"
+                style="border:1px solid var(--border);padding:4px 8px;color:var(--orange)">TypeScript</span>
+              <span class="mono" style="border:1px solid var(--border);padding:4px 8px;color:var(--orange)">SCSS</span>
+            </div>
+            <span class="mono" style="color:var(--red)">Unseal Details →</span>
+          </div>
+        </div>
+        <div class="card">
+          <div style="position: relative;">
+            <img src="./assets/images/nextus-tma.png" class="project-img">
+            <div style="position:absolute;top:16px;right:16px;
+        border:2px solid var(--orange);width:40px;height:40px;
+        display:grid;place-items:center;transform:rotate(45deg)">
+              <span style="transform:rotate(-45deg);font-weight:900">A</span>
+            </div>
+          </div>
+          <div style="padding:32px">
+            <h3>Nextus Telegram Mini App</h3>
+            <p style="color:#aaa">Developed a Tap-to-Earn Telegram Mini App integrated with Telegram bots. Implemented
+              secure local development and testing using Ngrok to enable seamless bot-to-app connectivity.</p>
+            <div style="display:flex;gap:8px;margin:16px 0">
+              <span class="mono" style="border:1px solid var(--border);padding:4px 8px;color:var(--orange)">React</span>
+              <span class="mono" style="border:1px solid var(--border);padding:4px 8px;color:var(--orange)">NGrok</span>
+              <span class="mono"
+                style="border:1px solid var(--border);padding:4px 8px;color:var(--orange)">Tailwind</span>
+            </div>
+            <span class="mono" style="color:var(--red)">Unseal Details →</span>
+          </div>
+        </div>
+        <div class="card">
+          <div style="position: relative;">
+            <img src="./assets/images/masterversesweb.png" class="project-img">
+            <div style="position:absolute;top:16px;right:16px;
+        border:2px solid var(--orange);width:40px;height:40px;
+        display:grid;place-items:center;transform:rotate(45deg)">
+              <span style="transform:rotate(-45deg);font-weight:900">M</span>
+            </div>
+          </div>
+          <div style="padding:32px">
+            <h3>Masterverses Website</h3>
+            <p style="color:#aaa">Designed and developed a modern, fully responsive landing page with strong visual
+              design, optimized layouts, and a smooth cross-device user experience.</p>
+            <div style="display:flex;gap:8px;margin:16px 0">
+              <span class="mono" style="border:1px solid var(--border);padding:4px 8px;color:var(--orange)">React</span>
+              <span class="mono"
+                style="border:1px solid var(--border);padding:4px 8px;color:var(--orange)">Bootstrap</span>
+            </div>
+            <span class="mono" style="color:var(--red)">Unseal Details →</span>
+          </div>
+        </div>
+        <div class="card">
+          <div style="position: relative;">
+            <img src="./assets/images/admin.png" class="project-img">
+            <div style="position:absolute;top:16px;right:16px;
+        border:2px solid var(--orange);width:40px;height:40px;
+        display:grid;place-items:center;transform:rotate(45deg)">
+              <span style="transform:rotate(-45deg);font-weight:900">M</span>
+            </div>
+          </div>
+          <div style="padding:32px">a
+            <h3>Nextus Admin Panel</h3>
+            <p style="color:#aaa">Built a fully responsive CRUD-based admin dashboard using React.js and Redux, enabling
+              efficient data management and streamlined administrative workflows.</p>
+            <div style="display:flex;gap:8px;margin:16px 0">
+              <span class="mono" style="border:1px solid var(--border);padding:4px 8px;color:var(--orange)">React</span>
+              <span class="mono" style="border:1px solid var(--border);padding:4px 8px;color:var(--orange)">Redux
+                Toolkit</span>
+            </div>
+            <span class="mono" style="color:var(--red)">Unseal Details →</span>
+          </div>
+        </div>
+        <div class="card">
+          <div style="position: relative;">
+            <img src="./assets/images/sancheti.png" class="project-img">
+            <div style="position:absolute;top:16px;right:16px;
+        border:2px solid var(--orange);width:40px;height:40px;
+        display:grid;place-items:center;transform:rotate(45deg)">
+              <span style="transform:rotate(-45deg);font-weight:900">M</span>
+            </div>
+          </div>
+          <div style="padding:32px">
+            <h3>Sancheti Bags — E-Commerce Platform</h3>
+            <p style="color:#aaa">Developed a full-featured e-commerce platform for a retail brand using PHP, supporting
+              product listings, cart, checkout, and order management with a responsive user interface.</p>
+            <div style="display:flex;gap:8px;margin:16px 0">
+              <span class="mono" style="border:1px solid var(--border);padding:4px 8px;color:var(--orange)">React</span>
+              <span class="mono"
+                style="border:1px solid var(--border);padding:4px 8px;color:var(--orange)">Bootstrap</span>
+            </div>
+            <span class="mono" style="color:var(--red)">Unseal Details →</span>
+          </div>
+        </div>
+        <div class="card">
+          <div style="position: relative;">
+            <img src="./assets/images/masterversesweb.png" class="project-img">
+            <div style="position:absolute;top:16px;right:16px;
+        border:2px solid var(--orange);width:40px;height:40px;
+        display:grid;place-items:center;transform:rotate(45deg)">
+              <span style="transform:rotate(-45deg);font-weight:900">S</span>
+            </div>
+          </div>
+          <div style="padding:32px">
+            <h3>Masterverses TMA</h3>
+            <p style="color:#aaa">Built a Pray-to-Earn Telegram Mini App with e-donation functionality, allowing users
+              to earn rewards through devotional actions while supporting digital donations within the platform.</p>
+            <div style="display:flex;gap:8px;margin:16px 0">
+              <span class="mono" style="border:1px solid var(--border);padding:4px 8px;color:var(--orange)">React</span>
+              <span class="mono"
+                style="border:1px solid var(--border);padding:4px 8px;color:var(--orange)">Tailwind</span>
+              <span class="mono" style="border:1px solid var(--border);padding:4px 8px;color:var(--orange)">Ngrok</span>
+            </div>
+            <span class="mono" style="color:var(--red)">Unseal Details →</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" style="background:#1a0503">
+    <div class="container">
+      <h2>Chronicles of <span style="color:var(--red)">Service</span></h2>
+      <div class="divider"></div>
+
+      <div class="timeline" style="margin-top:80px">
+        <div class="entry">
+          <span class="mono" style="color:var(--orange)">Aug '25 - Present</span>
+          <div class="content">
+            <h3>Frontend Developer</h3>
+            <p class="company">Endless Domains | Gurgaon</p>
+            <ul>
+              <li>» Developed and scaled high-performance frontend features using React.js</li>
+              <li>» Optimized rendering, state management, and API integrations for better UX</li>
+              <li>» Implemented pixel-perfect, responsive UI aligned with design systems</li>
+              <li>» Collaborated closely with product and backend teams to deliver scalable solutions</li>
+            </ul>
+
+          </div>
+        </div>
+        <div class="entry">
+          <span class="mono" style="color:var(--orange)">Jun '24 - Jul '25</span>
+          <div class="content">
+            <h3>Frontend Developer</h3>
+            <p class="company">Blockon IT services Pvt. LTD | Gurgaon</p>
+            <ul>
+              <li>» Built Web3-enabled dashboards and user interfaces using React.js and Redux</li>
+              <li>» Developed admin panels and asset management flows with CRUD functionality</li>
+              <li>» Integrated blockchain-based features for real-world asset tokenization platforms</li>
+              <li>» Ensured cross-browser compatibility and responsive design standards</li>
+            </ul>
+
+          </div>
+        </div>
+        <div class="entry">
+          <span class="mono" style="color:var(--orange)">Sep '23 - May '24</span>
+          <div class="content">
+            <h3>Frontend Developer</h3>
+            <p class="company">Programmics Technology | Raipur C.G</p>
+            <ul>
+              <li>» Developed interactive and responsive web interfaces using modern JavaScript</li>
+              <li>» Translated UI/UX designs into clean, reusable frontend components</li>
+              <li>» Improved page performance and accessibility across multiple projects</li>
+              <li>» Worked closely with designers to maintain visual and functional consistency</li>
+            </ul>
+
+          </div>
+        </div>
+        <div class="entry">
+          <span class="mono" style="color:var(--orange)">Aug '21 - Sep '23 </span>
+          <div class="content">
+            <h3>Web Developer</h3>
+            <p class="company">Shonav Creations Pvt. Ltd. | Raipur, C.G</p>
+            <ul>
+              <li>» Built and maintained dynamic websites and e-commerce platforms</li>
+              <li>» Worked with PHP, HTML, CSS, and JavaScript to deliver production-ready features</li>
+              <li>» Implemented responsive layouts and optimized UI for multiple screen sizes</li>
+              <li>» Managed Google Analytics, Handled Youtube, participated on SEO and Google Adsense</li>
+            </ul>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTICIPATION -->
+  <section id="participation" style="background:rgba(40,9,5,.5)">
+    <div class="container">
+      <h2 style="text-align:center">HackerHouse <span style="color:var(--orange)">Combat</span></h2>
+      <div class="divider" style="margin:auto"></div>
+
+      <div class="card" style="margin-top:60px;padding:40px;display:flex;gap:40px">
+        <div class="rotate-box"><span>ICP</span></div>
+        <div>
+          <h3>ICP Crewhouz HackerHouse 2025</h3>
+          <p style="color:#aaa">Participated in ICP Crewhouz HackeHouse March 2025 3.0 at Chandigarh University.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="d-md-flex justify-content-between">
+        <div class="col-md-5">
+        <h2>Summon <span style="color:var(--red)">A Ninja</span></h2>
+        <p style="color:#aaa;margin-top:20px">
+          High-rank missions require elite execution.
+        </p>
+      </div>
+      <form class="card col-md-6 bg-transparent" onsubmit="handleSubmit(event)">
+        <div class="field">
+          <input id="name" placeholder="Name">
+          <span class="error" id="nameError"></span>
+        </div>
+
+        <div class="field">
+          <input id="email" placeholder="Email">
+          <span class="error" id="emailError"></span>
+        </div>
+
+        <div class="field">
+          <textarea id="message" rows="4" placeholder="Mission Objective"></textarea>
+          <span class="error" id="messageError"></span>
+        </div>
+
+        <button type="submit">CAST SUMMON</button>
+      </form>
+      </div>
+    </div>
+  </section>
+
+      <!-- SUMMONING MODAL -->
+      <div id="summonModal" class="summon-modal">
+        <div class="summon-box">
+          <div class="spinner"></div>
+          <p>Summoning Ninja...</p>
+        </div>
+      </div>
+
+   <div class="bottom-bar">
+            <a href="https://www.linkedin.com/in/smriti-singh0710/" target="_blank">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" class="bi bi-linkedin"
+                    viewBox="0 0 16 16">
+                    <path
+                        d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z" />
+                </svg>
+            </a>
+            <a href="https://x.com/hello_smriti" target="_blank">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" class="bi bi-twitter-x"
+                    viewBox="0 0 16 16">
+                    <path
+                        d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                </svg>
+            </a>
+            <a href="https://github.com/thecreativecoder07" target="_blank">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" class="bi bi-github" viewBox="0 0 16 16">
+                    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
+                  </svg>
+            </a>
+            <a href="mailto:hello.itzsmriti@gmail.com" target="_blank">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" class="bi bi-envelope"
+                    viewBox="0 0 16 16">
+                    <path
+                        d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z" />
+                </svg>
+            </a>
+        </div>
+
+  <!-- SENSEI CHAT -->
+  <!-- <button id="senseiBtn">👁</button>
+
+  <div id="chatBox" hidden>
+    <div id="chatHeader">Sensei Guide</div>
+    <div id="messages">
+      <div class="msg ai">State your mission, shinobi.</div>
+    </div>
+    <input id="chatInput" placeholder="Ask your Sensei...">
+  </div> -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script src="./assets/script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
